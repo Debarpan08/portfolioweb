@@ -79,7 +79,7 @@ export default function Experience() {
             Experience
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-white">
-            Where I've Worked
+            Places I've Worked At
           </h2>
         </div>
 
